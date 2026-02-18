@@ -1,0 +1,53 @@
+{
+    "name": "advocates-hub/web-platform",
+    "description": "The Advocate's Hub - Legal Services Platform",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Group 8",
+            "email": "group8@advocateshub.co.ke"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-pdo": "*",
+        "ext-mysqli": "*",
+        "ext-json": "*",
+        "ext-fileinfo": "*",
+        "phpmailer/phpmailer": "^6.8",
+        "vlucas/phpdotenv": "^5.5",
+        "monolog/monolog": "^3.0",
+        "guzzlehttp/guzzle": "^7.0",
+        "firebase/php-jwt": "^6.0",
+        "respect/validation": "^2.0",
+        "league/flysystem": "^3.0",
+        "intervention/image": "^2.7",
+        "dompdf/dompdf": "^2.0",
+        "phpoffice/phpspreadsheet": "^1.24"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0",
+        "squizlabs/php_codesniffer": "^3.0",
+        "phpstan/phpstan": "^1.0",
+        "fakerphp/faker": "^1.20"
+    },
+    "autoload": {
+        "psr-4": {
+            "AdvocatesHub\\": "classes/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit tests",
+        "lint": "phpcs --standard=PSR12 classes/",
+        "fix": "phpcbf --standard=PSR12 classes/",
+        "analyze": "phpstan analyse classes/"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
